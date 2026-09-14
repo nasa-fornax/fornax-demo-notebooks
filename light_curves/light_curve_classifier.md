@@ -6,9 +6,9 @@ jupytext:
     format_version: 0.13
     jupytext_version: 1.16.0
 kernelspec:
-  display_name: py-light_curves
+  display_name: py-demo_notebooks
   language: python
-  name: py-light_curves
+  name: py-demo_notebooks
 ---
 
 # Light Curve Classifier
@@ -76,7 +76,7 @@ This cell will install them if needed:
 
 ```{code-cell} ipython3
 # Uncomment the next line to install dependencies if needed.
-# %pip install -r requirements_light_curves.txt
+# %pip install numpy matplotlib pandas astropy tqdm sktime sklearn scipy googledrivedownloader
 ```
 
 ```{code-cell} ipython3
