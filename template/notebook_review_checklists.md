@@ -40,8 +40,8 @@ If you’re writing or updating tutorial content, please use MyST Markdown — i
 -   Documentation:
 	-   Is every function documented?
    	-   Do all code cells have corresponding narratives/comments?
-   	-   Include information about which server type and environment to choose when logging in to Fornax and the notebook's expected runtime given that setup. For example:
-        -   "As of 2024 August, this notebook takes about 3 minutes to run to completion on Fornax using Server Type: 'Standard - 8GB RAM/4 CPU' and Environment: 'Default Astrophysics' (image)."
+   	-   Include information about which server type to choose when logging in to Fornax and the notebook's expected runtime given that setup. For example:
+        -   "As of 2026 December, this notebook takes about 3 minutes to run to completion on Fornax using Server Type: 'Small - 8GB RAM/2 CPU'."
 -   Dependencies and imports:
     -   Does the notebook have a corresponding `requirements_<notebook_filename>.txt` file listing all its direct dependencies?
     -   Are all dependencies listed in the requirements file in fact required? Please revisit the list as the notebook evolves.
