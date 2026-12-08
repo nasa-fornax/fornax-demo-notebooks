@@ -24,8 +24,25 @@ project:
          - https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-dd?catalog=irs_enhv211
 extends:
   - toc.yml
+
 site:
   template: book-theme
+  nav:
+    - title: Science Showcase Notebooks
+      url: ./
+    - title: How-to Notebooks
+      url: https://nasa-fornax.github.io/fornax-howtos/
+    - title: Documentation
+      url: https://docs.fornax.sciencecloud.nasa.gov
+    - title: Archive Notebooks
+      children:
+        - title: IRSA
+          url: https://caltech-ipac.github.io/irsa-tutorials/
+        - title: MAST
+          url: https://spacetelescope.github.io/mast_notebooks/
+        - title: HEASARC
+          url: https://heasarc.github.io/heasarc-tutorials/
+
   options:
     favicon: _static/fornax_favicon.ico
     logo: _static/fornax_logo.png
