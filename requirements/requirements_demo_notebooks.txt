@@ -29,6 +29,10 @@ lsdb[s3fs]>=0.8.1
 # Required by lsdb, a few versions are known to cause issues
 fsspec!=2025.12,!=2026.1
 hpgeom
+specutils>=1.20.1
+sparclclient>=1.3.0
+boto3
+botocore
 ## Optional indirect dependencies required by functionalities
 # Required by functionality we use from acstools
 scikit-image
