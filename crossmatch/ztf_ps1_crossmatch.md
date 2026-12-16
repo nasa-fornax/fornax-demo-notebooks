@@ -6,9 +6,9 @@ jupytext:
     format_version: 0.13
     jupytext_version: 1.19.1
 kernelspec:
-  display_name: py-ztf_ps1_crossmatch
+  display_name: py-demo_notebooks
   language: python
-  name: py-ztf_ps1_crossmatch
+  name: py-demo_notebooks
 ---
 
 # Cross-Match ZTF and Pan-STARRS using LSDB
