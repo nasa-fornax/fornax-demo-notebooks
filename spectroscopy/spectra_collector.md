@@ -6,8 +6,8 @@ jupytext:
     format_version: 0.13
     jupytext_version: 1.18.1
 kernelspec:
-  name: py-spectra_collector
-  display_name: py-spectra_collector
+  name: py-demo_notebooks
+  display_name: py-demo_notebooks
   language: python
 ---
 
@@ -94,7 +94,7 @@ This cell will install them if needed:
 
 ```{code-cell} ipython3
 # Uncomment the next line to install dependencies if needed.
-# %pip install -r requirements_spectra_collector.txt
+# %pip install numpy pandas requests astropy pyvo astroquery "sparclclient>=1.3.0" "specutils>=1.20.1" boto3 botocore fsspec
 ```
 
 ```{code-cell} ipython3

@@ -6,9 +6,9 @@ jupytext:
     format_version: 0.13
     jupytext_version: 1.19.4
 kernelspec:
-  display_name: py-light_curve_collector
+  display_name: py-demo_notebooks
   language: python
-  name: py-light_curve_collector
+  name: py-demo_notebooks
 ---
 
 # Make Multi-Wavelength Light Curves Using Archival Data
@@ -83,7 +83,7 @@ This cell will install them if needed:
 
 ```{code-cell} ipython3
 # Uncomment the next line to install dependencies if needed.
-# %pip install --pre -r requirements_light_curve_collector.txt
+# %pip install numpy "pandas[aws, parquet]" matplotlib scipy requests astropy pyvo astroquery acstools hpgeom lightkurve pyarrow lsdb[s3fs] alerce tqdm dask[distributed,dataframe] scikit-image ipywidgets
 ```
 
 ```{code-cell} ipython3
