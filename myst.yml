@@ -29,7 +29,7 @@ site:
   template: book-theme
   nav:
     - title: Science Showcase Notebooks
-      url: ./
+      url: /.
     - title: How-to Notebooks
       url: https://nasa-fornax.github.io/fornax-howtos/
     - title: Documentation
